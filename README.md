@@ -28,7 +28,7 @@ English: A tiny macOS background utility that turns the MacBook microphone/dicta
 ## 安装
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/piaomiaoguying/MicKeyBridge.git
 cd MicKeyBridge
 ./install.sh
 ```
